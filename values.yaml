@@ -90,6 +90,8 @@ api:
 # Storage API 服务
 storageApi:
   replicaCount: 1
+  # 地名搜索接口请求 Nominatim 时的 User-Agent，OpenStreetMap 建议格式为应用名加联系方式
+  nominatimUserAgent: "HoroMap"
   image:
     repository: horo-storage-api
     tag: latest

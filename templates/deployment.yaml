@@ -135,6 +135,8 @@ spec:
               value: "{{ .Values.database.type }}://{{ .Values.database.user }}:{{ .Values.database.password }}@{{ .Values.database.host }}/{{ .Values.database.database }}"
             - name: TOKEN_EXPIRE_SECONDS
               value: "{{ .Values.jwt.expire }}"
+            - name: NOMINATIM_USER_AGENT
+              value: "{{ .Values.storageApi.nominatimUserAgent }}"
             - name: LOG4RS_CONFIG
               value: /app/config/log4rs.yaml
             - name: TZ
